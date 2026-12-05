@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { services } from '../data/mock';
-import { Code2, Bot, Database, Briefcase, Headphones, Server, ArrowUpRight } from 'lucide-react';
+import { Code2, Bot, Database, Briefcase, Headphones, Server, Network, Route, ShieldCheck, ArrowUpRight } from 'lucide-react';
 
 const iconMap = {
   Code2,
@@ -9,7 +9,10 @@ const iconMap = {
   Database,
   Briefcase,
   Headphones,
-  Server
+  Server,
+  Network,
+  Route,
+  ShieldCheck
 };
 
 const Services = () => {

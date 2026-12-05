@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { skills } from '../data/mock';
 
 const Skills = () => {
-  const categories = ['IT Support', 'System Admin','Networking', 'Tools', 'Bonus Tech'];
+  const categories = [...new Set(skills.map((skill) => skill.category))];
 
   const containerVariants = {
     hidden: { opacity: 0 },

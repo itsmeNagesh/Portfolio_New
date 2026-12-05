@@ -1,148 +1,252 @@
 
+
 export const personalInfo = {
   name: "Nagesh Kumar Kushwaha",
 
-  role: "IT Support Engineer | System Administrator | Network Support",
+  role: "Network Engineer",
 
-  tagline: "Ensuring Reliable IT Infrastructure, Systems & User Support",
+  tagline:
+    "Designing, Configuring & Troubleshooting Reliable Enterprise Network Infrastructure",
 
-  bio: "Dedicated IT Support Engineer with hands-on experience in system administration, hardware & software troubleshooting, network configuration, and end-user support. Skilled in maintaining IT infrastructure, resolving technical issues, and ensuring smooth system operations. Experienced with Windows/Linux environments, networking basics, and technical support along with knowledge of Java, React.js, and Spring Boot for web-based solutions. Passionate about delivering reliable IT services and improving system efficiency.",
+  bio:
+    "Network Engineer with hands-on experience in IT infrastructure management, network administration, system troubleshooting, and enterprise technical support. Skilled in Cisco networking technologies, routing and switching, VLANs, trunking, inter-VLAN routing, static routing, OSPF, EIGRP, BGP, DHCP, DNS, and network troubleshooting. Familiar with Cisco IOS, Windows Server administration, Linux fundamentals, and network security concepts. Currently advancing networking expertise through CCNP-level studies, with a focus on enterprise networking, security, and firewall technologies. Passionate about building reliable, secure, and scalable network infrastructures.",
 
   email: "nagesh91555@gmail.com",
   phone: "+91-9155548512",
   location: "Ghaziabad, India",
 
-  availability: "Open to IT Support, System Administrator & Network Support Roles (India & Abroad)"
-}
+  availability:
+    "Open to Network Engineer, NOC Engineer, Network Support & Network Administrator Roles (India & Abroad)"
+};
+
 export const skills = [
-  // IT Support & System
-  { name: "IT Technical Support", level: 92, category: "IT Support" },
-  { name: "Hardware Troubleshooting", level: 90, category: "IT Support" },
-  { name: "Software Installation & Configuration", level: 92, category: "IT Support" },
-  { name: "System Maintenance", level: 88, category: "IT Support" },
-  { name: "Remote Desktop Support", level: 85, category: "IT Support" },
 
-  // Operating Systems
-  { name: "Windows Administration", level: 90, category: "System Admin" },
-  { name: "Linux Basics", level: 75, category: "System Admin" },
-  { name: "User & Access Management", level: 85, category: "System Admin" },
+  // Routing & Switching
+  { name: "Cisco Routing & Switching", level: 90, category: "Networking" },
+  { name: "VLAN & Inter-VLAN Routing", level: 90, category: "Networking" },
+  { name: "Trunking & EtherChannel", level: 85, category: "Networking" },
+  { name: "Static & Default Routing", level: 90, category: "Networking" },
+  { name: "OSPF", level: 85, category: "Routing Protocols" },
+  { name: "EIGRP", level: 82, category: "Routing Protocols" },
+  { name: "BGP", level: 80, category: "Routing Protocols" },
+  { name: "Route Redistribution", level: 78, category: "Routing Protocols" },
+  { name: "ACL & Prefix Lists", level: 82, category: "Networking" },
 
-  // Networking
-  { name: "Computer Networking", level: 91, category: "Networking" },
-  { name: "LAN/WAN Configuration", level: 82, category: "Networking" },
-  { name: "Router & Switch Configuration", level: 80, category: "Networking" },
-  { name: "IP Addressing & DNS", level: 88, category: "Networking" },
-  { name: "Network Troubleshooting", level: 86, category: "Networking" },
+  // Network Services
+  { name: "DHCP & DHCP Relay", level: 90, category: "Network Services" },
+  { name: "DNS", level: 85, category: "Network Services" },
+  { name: "NAT & PAT", level: 85, category: "Network Services" },
+  { name: "IPv4 & IPv6 Addressing", level: 90, category: "Network Services" },
+  { name: "Subnetting & VLSM", level: 90, category: "Network Services" },
+  { name: "HSRP & Gateway Redundancy", level: 75, category: "Networking" },
 
-  // Tools & Technologies
-  { name: "Ticketing Systems", level: 80, category: "Tools" },
-  { name: "MS Office 365", level: 90, category: "Tools" },
-  { name: "Printer & Peripheral Support", level: 88, category: "Tools" },
-  { name: "Git & GitHub", level: 75, category: "Tools" },
+  // Network Security
+  { name: "Network Security Fundamentals", level: 80, category: "Security" },
+  { name: "Cisco ACL", level: 82, category: "Security" },
+  { name: "Firewall Fundamentals", level: 75, category: "Security" },
+  { name: "Palo Alto Firewall", level: 65, category: "Security" },
+  { name: "Fortinet Firewall", level: 65, category: "Security" },
 
-  // Bonus Development Skills (extra advantage)
-  { name: "DBMS", level: 92, category: "Bonus Tech" },
-  { name: "SQL", level: 80, category: "Bonus Tech" },
-  { name: "Java & Spring Boot Basics", level: 75, category: "Bonus Tech" },
-  { name: "HTML/CSS/JavaScript", level: 80, category: "Bonus Tech" },
-  { name: "React.js Basics", level: 70, category: "Bonus Tech" },
- 
-  
+  // Network Troubleshooting & Tools
+  { name: "Network Troubleshooting", level: 90, category: "Tools" },
+  { name: "Cisco IOS CLI", level: 90, category: "Tools" },
+  { name: "Cisco Packet Tracer", level: 90, category: "Tools" },
+  { name: "GNS3", level: 80, category: "Tools" },
+  { name: "Wireshark Fundamentals", level: 70, category: "Tools" },
 
- 
+  // System Administration
+  { name: "Windows Administration", level: 88, category: "System Admin" },
+  { name: "Linux Fundamentals", level: 75, category: "System Admin" },
+  { name: "Active Directory Basics", level: 75, category: "System Admin" },
+  { name: "Hardware & Software Troubleshooting", level: 90, category: "IT Support" },
+
+  // Additional Technical Skills
+  { name: "Microsoft 365", level: 85, category: "IT Support" },
+  { name: "SQL & DBMS", level: 80, category: "Additional Skills" },
+  { name: "Java & Spring Boot Basics", level: 70, category: "Additional Skills" },
+  { name: "Git & GitHub", level: 75, category: "Additional Skills" }
+
 ];
+
+
 export const projects = [
+
   {
     id: 1,
-    title: "College IT Infrastructure & Support Management",
-    description: "Managed and maintained complete IT infrastructure including system installation, network connectivity, printer setup, and technical support for staff and students. Provided troubleshooting, system upgrades, and ensured smooth daily IT operations.",
-    techStack: ["Windows", "Networking", "Hardware", "LAN/WAN", "System Troubleshooting"],
-    image: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=800&q=80",
+    title: "Enterprise Network Design & Implementation",
+
+    description:
+      "Designed and configured a multi-router and multi-switch enterprise network using Cisco technologies. Implemented VLANs, trunking, inter-VLAN routing, static routing, OSPF, EIGRP, and BGP. Configured DHCP services, network segmentation, and connectivity between multiple LAN environments. Performed end-to-end network troubleshooting and connectivity verification.",
+
+    techStack: [
+      "Cisco Routers & Switches",
+      "VLAN",
+      "Inter-VLAN Routing",
+      "OSPF",
+      "EIGRP",
+      "BGP",
+      "DHCP",
+      "Cisco IOS"
+    ],
+
+    image:
+      "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&q=80",
+
     github: "#",
     demo: "#",
     featured: true
   },
+
   {
     id: 2,
-    title: "Network Setup & System Configuration Project",
-    description: "Configured LAN network, router setup, IP addressing, and system sharing for office environment. Implemented printer sharing, software installation, and performance optimization for multiple systems.",
-    techStack: ["Networking", "Router Configuration", "IP Addressing", "Windows Admin", "Remote Support"],
-    image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&q=80",
+    title: "Dynamic Routing & Network Connectivity Lab",
+
+    description:
+      "Implemented dynamic routing protocols including OSPF, EIGRP, and BGP in multi-router topologies. Practiced route redistribution, default routing, route filtering, prefix lists, route maps, and path selection. Verified routing tables, analyzed routing behavior, and resolved network reachability issues.",
+
+    techStack: [
+      "OSPF",
+      "EIGRP",
+      "BGP",
+      "Route Redistribution",
+      "Prefix Lists",
+      "Route Maps",
+      "GNS3",
+      "Cisco IOS"
+    ],
+
+    image:
+      "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80",
+
+    github: "#",
+    demo: "#",
+    featured: true
+  },
+
+  {
+    id: 3,
+    title: "Network Security & Firewall Configuration",
+
+    description:
+      "Practiced network security fundamentals including Access Control Lists, traffic filtering, network segmentation, and secure device management. Developed foundational knowledge of enterprise firewall technologies, including Palo Alto and Fortinet.",
+
+    techStack: [
+      "Cisco ACL",
+      "Network Security",
+      "Fortinet",
+      "SSH",
+      "Traffic Filtering"
+    ],
+
+    image:
+      "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&q=80",
+
     github: "#",
     demo: "#",
     featured: false
   },
-  // {
-  //   id: 3,
-  //   title: "AI Chatbot Web Application",
-  //   description: "Developed intelligent chatbot using React.js and Spring Boot with REST API integration. Provides automated responses, real-time chat, and user-friendly interface for web platforms.",
-  //   techStack: ["React.js", "Java", "Spring Boot", "MySQL", "REST API"],
-  //   image: "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=800&q=80",
-  //   github: "#",
-  //   demo: "#",
-  //   featured: false
-  // },
-  // {
-  //   id: 4,
-  //   title: "Personal Portfolio Website",
-  //   description: "Modern responsive portfolio website built with React.js and Tailwind CSS showcasing IT support, system administration, and web development skills with smooth UI and animations.",
-  //   techStack: ["React.js", "Tailwind CSS", "JavaScript", "Responsive Design"],
-  //   image: "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=800&q=80",
-  //   github: "#",
-  //   demo: "#",
-  //   featured: false
-  // }
-];
-export const services = [
+
   {
-    id: 1,
-    title: "IT Support & Technical Assistance",
-    description: "Professional IT support including hardware troubleshooting, software installation, system maintenance, and end-user technical assistance for smooth daily operations.",
-    icon: "Headphones"
-  },
-  {
-    id: 2,
-    title: "System & Network Administration",
-    description: "Windows system administration, user access management, LAN/WAN setup, router configuration, network troubleshooting, and IT infrastructure maintenance.",
-    icon: "Server"
-  },
-  // {
-  //   id: 3,
-  //   title: "Web Development",
-  //   description: "Modern responsive web applications using React.js, Java Spring Boot, and MySQL. Fast, secure, and scalable solutions for businesses and startups.",
-  //   icon: "Code2"
-  // },
-  // {
-  //   id: 4,
-  //   title: "AI Chatbot & Automation",
-  //   description: "Smart AI chatbot development and automation solutions to improve customer support, engagement, and business productivity.",
-  //   icon: "Bot"
-  // },
-  // {
-  //   id: 5,
-  //   title: "Freelance IT & Web Services",
-  //   description: "Available for freelance IT support, website development, system setup, and remote technical support for clients in India and abroad.",
-  //   icon: "Briefcase"
-  // }
+    id: 4,
+    title: "IT Infrastructure & System Administration",
+
+    description:
+      "Managed IT infrastructure, hardware and software troubleshooting, operating system installation, LAN connectivity, printer configuration, user support, and system maintenance. Supported daily IT operations and resolved technical issues across multiple systems.",
+
+    techStack: [
+      "Windows Administration",
+      "LAN/WAN",
+      "DHCP",
+      "DNS",
+      "Hardware Troubleshooting",
+      "System Administration"
+    ],
+
+    image:
+      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=800&q=80",
+
+    github: "#",
+    demo: "#",
+    featured: false
+  }
+
 ];
 
-export const experience = [
-{
-id: 1,
-year: "Aug 2024 – Aug 2026",
-title: "Assistant System Manager/IT Technical Support",
-company: "Sanskar Educational Group, Ghaziabad",
-description:
-"Providing hardware and software troubleshooting across campus systems. Managing OS installation, system maintenance, and user technical support. Configuring LAN/WAN, IP addressing, DHCP/DNS, routers, Wi-Fi and printer support. Supporting Microsoft 365, Google Workspace and basic Active Directory tasks."
-},
-{
-id: 2,
-year: "June 2023 – July 2024",
-title: "IT Support Engineer",
-company: "Agicent Technologies, Noida",
-description: "Resolved complex hardware, software, and network infrastructure issues for internal teams and global clients. Managed system configurations, OS deployment, and user access controls while maintaining 95%+ SLA targets. Automated routine maintenance tasks to optimize hardware lifecycle and maximize company-wide productivity."
-}
+
+export const services = [
+
+  {
+    id: 1,
+    title: "Network Configuration & Management",
+
+    description:
+      "Cisco router and switch configuration, VLAN implementation, trunking, inter-VLAN routing, IP addressing, and enterprise network connectivity management.",
+
+    icon: "Network"
+  },
+
+  {
+    id: 2,
+    title: "Routing & Switching Solutions",
+
+    description:
+      "Configuration and troubleshooting of static routing, OSPF, EIGRP, BGP, route redistribution, and enterprise routing infrastructure.",
+
+    icon: "Route"
+  },
+
+  {
+    id: 3,
+    title: "Network Security & Firewall",
+
+    description:
+      "Fundamental network security implementation, ACL configuration, traffic filtering, secure device access, and firewall technologies.",
+
+    icon: "ShieldCheck"
+  },
+
+  {
+    id: 4,
+    title: "IT Infrastructure & System Administration",
+
+    description:
+      "Windows administration, hardware and software troubleshooting, LAN/WAN support, system maintenance, DHCP, DNS, and end-user technical support.",
+
+    icon: "Server"
+  }
+
 ];
+
+
+
+export const experience = [
+
+  {
+    id: 1,
+    year: "Aug 2024 – Aug 2026",
+
+    title: "Network Technician",
+
+    company: "Sanskar Educational Group, Ghaziabad",
+
+    description:
+      "Managed campus IT infrastructure and provided technical support across multiple departments. Configured and maintained LAN/WAN connectivity, IP addressing, DHCP, DNS, routers, Wi-Fi, and network printers. Performed hardware and software troubleshooting, operating system installation, system maintenance, and user access management. Supported Microsoft 365, Google Workspace, and basic Active Directory operations."
+  },
+
+  {
+    id: 2,
+    year: "June 2023 – July 2024",
+
+    title: "Software Developer",
+
+    company: "Agicent Technologies, Noida",
+
+    description:
+      "Provided technical support for hardware, software, operating systems, and network connectivity issues. Managed system configurations, OS deployment, user access controls, and troubleshooting activities. Supported internal teams and clients while maintaining service-level targets and ensuring reliable IT operations."
+  }
+
+];
+
 
 export const socialLinks = {
   linkedin: "https://www.linkedin.com/in/nagesh-kumar-kushwaha-1b22a5231/",
@@ -150,6 +254,6 @@ export const socialLinks = {
   fiverr: "#placeholder-fiverr",
   upwork: "#placeholder-upwork",
   twitter: "#placeholder-twitter",
-  email: "mailto:nagesh.dev@example.com"
+  email: "mailto:nagesh91555@gmail.com"
 };
 
