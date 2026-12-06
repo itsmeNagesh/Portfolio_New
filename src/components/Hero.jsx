@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { personalInfo, socialLinks } from '../data/mock';
-import { Github, Linkedin, Mail, Briefcase, ChevronDown, Code2, Database, Cpu, Sparkles } from 'lucide-react';
+import { Github, Linkedin, Mail, Briefcase, ChevronDown, Router, Network, ShieldCheck, Cable } from 'lucide-react';
 import profilePhoto from '../profile-photo.png';
 import { Button } from './ui/button';
 
@@ -74,7 +74,7 @@ return ( <section className="relative min-h-screen flex items-center justify-cen
       transition={{ duration: 3, repeat: Infinity }}
       className="absolute -top-4 right-6 sm:right-10 w-10 h-10 sm:w-14 sm:h-14 glass rounded-lg flex items-center justify-center"
     >
-      <Code2 className="w-5 h-5 sm:w-7 sm:h-7 text-purple-400" />
+      <Router className="w-5 h-5 sm:w-7 sm:h-7 text-purple-400" />
     </motion.div>
 
     {/* Bottom Left */}
@@ -83,7 +83,7 @@ return ( <section className="relative min-h-screen flex items-center justify-cen
       transition={{ duration: 3, repeat: Infinity, delay: 1 }}
       className="absolute bottom-4 -left-4 sm:-left-6 w-10 h-10 sm:w-14 sm:h-14 glass rounded-lg flex items-center justify-center"
     >
-      <Database className="w-5 h-5 sm:w-7 sm:h-7 text-cyan-400" />
+      <Cable className="w-5 h-5 sm:w-7 sm:h-7 text-cyan-400" />
     </motion.div>
 
     {/* Top Left */}
@@ -92,7 +92,7 @@ return ( <section className="relative min-h-screen flex items-center justify-cen
       transition={{ duration: 4, repeat: Infinity, delay: 0.5 }}
       className="absolute top-8 -left-4 sm:-left-6 w-10 h-10 sm:w-14 sm:h-14 glass rounded-lg flex items-center justify-center"
     >
-      <Cpu className="w-5 h-5 sm:w-7 sm:h-7 text-cyan-400" />
+      <Network className="w-5 h-5 sm:w-7 sm:h-7 text-cyan-400" />
     </motion.div>
 
     {/* Bottom Right */}
@@ -101,7 +101,7 @@ return ( <section className="relative min-h-screen flex items-center justify-cen
       transition={{ duration: 4, repeat: Infinity, delay: 1.5 }}
       className="absolute bottom-10 -right-4 sm:-right-6 w-10 h-10 sm:w-14 sm:h-14 glass rounded-lg flex items-center justify-center"
     >
-      <Sparkles className="w-5 h-5 sm:w-7 sm:h-7 text-purple-400" />
+      <ShieldCheck className="w-5 h-5 sm:w-7 sm:h-7 text-purple-400" />
     </motion.div>
 
   </div>
