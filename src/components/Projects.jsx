@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { projects } from '../data/mock';
-import { ExternalLink, Github } from 'lucide-react';
+import { ExternalLink } from 'lucide-react';
 import { Button } from './ui/button';
 
 const Projects = () => {
@@ -81,15 +81,6 @@ const Projects = () => {
                 </div>
                 
                 <div className="flex gap-4">
-                  <Button
-                    variant="outline"
-                    size="sm"
-                    className="border-cyan-500/50 hover:border-cyan-500 bg-transparent hover:bg-cyan-500/10 text-cyan-400"
-                    onClick={() => window.open(project.github, '_blank')}
-                  >
-                    <Github className="w-4 h-4 mr-2" />
-                    Code
-                  </Button>
                   <Button
                     variant="outline"
                     size="sm"

@@ -33,7 +33,7 @@ const Experience = () => {
             <span className="gradient-text">Experience Timeline</span>
           </h2>
           <p className="text-gray-400 text-lg max-w-2xl mx-auto">
-            My professional journey in software development
+            My professional journey in network and IT support
           </p>
         </motion.div>
 

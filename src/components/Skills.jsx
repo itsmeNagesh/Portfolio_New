@@ -62,7 +62,6 @@ const Skills = () => {
                     <div key={skill.name} className="space-y-2">
                       <div className="flex justify-between items-center">
                         <span className="text-gray-300 font-medium">{skill.name}</span>
-                        <span className="text-cyan-400 text-sm">{skill.level}%</span>
                       </div>
                       <div className="h-2 bg-gray-800 rounded-full overflow-hidden">
                         <motion.div

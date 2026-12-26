@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { personalInfo, socialLinks } from '../data/mock';
-import { Mail, Send, Github, Linkedin, MapPin, Phone } from 'lucide-react';
+import { Mail, Send, MapPin, Phone } from 'lucide-react';
 import { Button } from './ui/button';
 import { Input } from './ui/input';
 import { Textarea } from './ui/textarea';
@@ -86,7 +86,12 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="text-gray-400 text-sm">Email</p>
-                  <p className="text-white font-medium">{personalInfo.email}</p>
+                  <a
+                    href={`mailto:${personalInfo.email}`}
+                    className="text-white font-medium hover:text-cyan-400 transition-colors"
+                  >
+                    {personalInfo.email}
+                  </a>
                 </div>
               </div>
 
@@ -115,22 +120,6 @@ const Contact = () => {
             <div className="pt-4">
               <p className="text-gray-400 mb-4">Connect with me:</p>
               <div className="flex gap-4">
-                <a
-                  href={socialLinks.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-12 h-12 flex items-center justify-center rounded-lg glass hover:neon-glow transition-all duration-300"
-                >
-                  <Github className="w-5 h-5 text-gray-300" />
-                </a>
-                <a
-                  href={socialLinks.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-12 h-12 flex items-center justify-center rounded-lg glass hover:neon-glow transition-all duration-300"
-                >
-                  <Linkedin className="w-5 h-5 text-gray-300" />
-                </a>
                 <a
                   href={socialLinks.email}
                   className="w-12 h-12 flex items-center justify-center rounded-lg glass hover:neon-glow transition-all duration-300"

@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { personalInfo, socialLinks } from '../data/mock';
-import { Github, Linkedin, Mail, Briefcase, ChevronDown, Router, Network, ShieldCheck, Cable } from 'lucide-react';
+import { Mail, Briefcase, ChevronDown, Router, Network, ShieldCheck, Cable } from 'lucide-react';
 import profilePhoto from '../profile-photo.png';
 import { Button } from './ui/button';
 
@@ -156,8 +156,6 @@ return ( <section className="relative min-h-screen flex items-center justify-cen
         </div>
 
         <div className="flex gap-4 pt-4">
-          <a href={socialLinks.github} target="_blank"><Github className="w-6 h-6 text-gray-300 hover:text-cyan-400"/></a>
-          <a href={socialLinks.linkedin} target="_blank"><Linkedin className="w-6 h-6 text-gray-300 hover:text-cyan-400"/></a>
           <a href={socialLinks.email}><Mail className="w-6 h-6 text-gray-300 hover:text-cyan-400"/></a>
         </div>
       </motion.div>

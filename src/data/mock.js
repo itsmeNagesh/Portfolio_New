@@ -3,7 +3,7 @@
 export const personalInfo = {
   name: "Nagesh Kumar Kushwaha",
 
-  role: "Network Engineer",
+  role: "Network Engineer | IT Support Engineer ",
 
   tagline:
     "Designing, Configuring & Troubleshooting Reliable Enterprise Network Infrastructure",
@@ -13,7 +13,7 @@ export const personalInfo = {
 
   email: "nagesh91555@gmail.com",
   phone: "+91-9155548512",
-  location: "Ghaziabad, India",
+  location: "Bihar, India",
 
   availability:
     "Open to Network Engineer, NOC Engineer, Network Support & Network Administrator Roles (India & Abroad)"
@@ -54,17 +54,24 @@ export const skills = [
   { name: "GNS3", level: 80, category: "Tools" },
   { name: "Wireshark Fundamentals", level: 70, category: "Tools" },
 
+  // Additional Technical Skills
+  { name: "Microsoft Office", level: 85, category: "IT Support" },
+  { name: "IT Helpdesk & Technical Support", level: 90, category: "IT Support" },
+  { name: "Ticketing System Management", level: 85, category: "IT Support" },
+  { name: "Remote Desktop Support", level: 85, category: "IT Support" },
+  { name: "User Account & Password Management", level: 85, category: "IT Support" },
+  { name: "Endpoint & Device Management", level: 85, category: "IT Support" },
+  { name: "Printer & Peripheral Support", level: 80, category: "IT Support" },
+  { name: "JavaScript ", level: 70, category: "Additional Skills" },
+  { name: "SQL & DBMS", level: 80, category: "Additional Skills" },
+  { name: "Java ", level: 70, category: "Additional Skills" },
+  { name: "Git & GitHub", level: 75, category: "Additional Skills" }
+
   // System Administration
-  { name: "Windows Administration", level: 88, category: "System Admin" },
+,
   { name: "Linux Fundamentals", level: 75, category: "System Admin" },
   { name: "Active Directory Basics", level: 75, category: "System Admin" },
   { name: "Hardware & Software Troubleshooting", level: 90, category: "IT Support" },
-
-  // Additional Technical Skills
-  { name: "Microsoft 365", level: 85, category: "IT Support" },
-  { name: "SQL & DBMS", level: 80, category: "Additional Skills" },
-  { name: "Java & Spring Boot Basics", level: 70, category: "Additional Skills" },
-  { name: "Git & GitHub", level: 75, category: "Additional Skills" }
 
 ];
 
@@ -128,7 +135,7 @@ export const projects = [
     title: "Network Security & Firewall Configuration",
 
     description:
-      "Practiced network security fundamentals including Access Control Lists, traffic filtering, network segmentation, and secure device management. Developed foundational knowledge of enterprise firewall technologies, including Palo Alto and Fortinet.",
+      "Practiced network security fundamentals including Access Control Lists, traffic filtering, network segmentation, and secure device management. Developed foundational knowledge of enterprise firewall technologies,  Fortinet.",
 
     techStack: [
       "Cisco ACL",
@@ -223,34 +230,32 @@ export const experience = [
 
   {
     id: 1,
-    year: "Aug 2024 – Aug 2026",
+    year: "Oct 2024 – Nov 2026",
 
-    title: "Network Technician",
+    title: "Network Technician / IT Support",
 
-    company: "Sanskar Educational Group, Ghaziabad",
+    company: "Sanskar Educational Group, Ghaziabad, India",
 
     description:
-      "Managed campus IT infrastructure and provided technical support across multiple departments. Configured and maintained LAN/WAN connectivity, IP addressing, DHCP, DNS, routers, Wi-Fi, and network printers. Performed hardware and software troubleshooting, operating system installation, system maintenance, and user access management. Supported Microsoft 365, Google Workspace, and basic Active Directory operations."
+      "Managed LAN/WAN, routers, switches, Wi-Fi and DHCP/DNS services. Configured Cisco devices with IP addressing, VLANs, trunk ports, static routing, SSH and basic OSPF. Performed fault isolation using ping, traceroute, interface checks and routing-table verification. Supported Microsoft 365, Outlook, user accounts, printers and shared resources. Resolved network, hardware and software faults through on-site support and maintained configuration records, documentation and IT asset information."
   },
 
   {
     id: 2,
-    year: "June 2023 – July 2024",
+    year: "May 2023 – Jun 2024",
 
-    title: "Software Developer",
+    title: "IT Support Engineer",
 
-    company: "Agicent Technologies, Noida",
+    company: "Agicent Technologies, Noida, India",
 
     description:
-      "Provided technical support for hardware, software, operating systems, and network connectivity issues. Managed system configurations, OS deployment, user access controls, and troubleshooting activities. Supported internal teams and clients while maintaining service-level targets and ensuring reliable IT operations."
+      "Troubleshot LAN, DNS, DHCP, internet and Wi-Fi issues. Installed and supported Windows systems, applications, printers and peripherals. Supported users with system configuration, email/Outlook setup and application issues. Performed preventive maintenance and maintained hardware and software inventory."
   }
 
 ];
 
 
 export const socialLinks = {
-  linkedin: "https://www.linkedin.com/in/nagesh-kumar-kushwaha-1b22a5231/",
-  github: "#placeholder-github",
   fiverr: "#placeholder-fiverr",
   upwork: "#placeholder-upwork",
   twitter: "#placeholder-twitter",

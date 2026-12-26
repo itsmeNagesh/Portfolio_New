@@ -1,6 +1,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { services } from '../data/mock';
+import ccnaCertificate from '../assets/CCNA.png';
+import ccnpCertificate from '../assets/CCNP.png';
 import { Code2, Bot, Database, Briefcase, Headphones, Server, Network, Route, ShieldCheck, ArrowUpRight } from 'lucide-react';
 
 const iconMap = {
@@ -30,6 +32,27 @@ const Services = () => {
     hidden: { opacity: 0, scale: 0.8 },
     visible: { opacity: 1, scale: 1 }
   };
+
+  const certifications = [
+    {
+      label: "Network Bulls Certificate",
+      title: "CCNA",
+      description: "Cisco Certified Network Associate (CCNA) training covering network fundamentals, IP connectivity, routing and switching, network access, automation, and basic security concepts.",
+      href: ccnaCertificate
+    },
+    {
+      label: "Network Bulls Certificate",
+      title: "CCNP",
+      description: "Cisco Certified Network Professional (CCNP) training covering advanced enterprise routing, switching, network design, security, troubleshooting, and automation.",
+      href: ccnpCertificate
+    },
+    {
+      label: "Coursera Certification",
+      title: "Google IT Support Professional Certificate",
+      description: "A Google professional certificate covering troubleshooting, customer service, operating systems, system administration, networking, and IT security fundamentals.",
+      href: "https://drive.google.com/file/d/1uDFZ95d_v6xqf11etypEMqkCBpJmmwp7/view?usp=sharing"
+    }
+  ];
 
   return (
     <section id="services" className="relative py-20 px-4 sm:px-6 lg:px-8">
@@ -87,29 +110,32 @@ const Services = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="mt-8 glass rounded-2xl p-6 sm:p-8 border border-cyan-500/20"
+          className="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6"
         >
-          <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
-            <div className="max-w-2xl">
-              <p className="text-cyan-400 font-semibold mb-2">Coursera Certification</p>
-              <h3 className="text-2xl sm:text-3xl font-bold text-white mb-3">
-                Google IT Support Professional Certificate
-              </h3>
-              <p className="text-gray-300 leading-relaxed">
-                Displayed below the services section so your Coursera certification is highlighted alongside your IT support and infrastructure offerings.
-              </p>
-            </div>
-
-            <a
-              href="https://drive.google.com/file/d/1uDFZ95d_v6xqf11etypEMqkCBpJmmwp7/view?usp=sharing"
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg bg-gradient-to-r from-cyan-500 to-blue-600 text-white font-medium hover:opacity-90 transition"
+          {certifications.map((certification) => (
+            <div
+              key={certification.title}
+              className="glass rounded-2xl p-6 border border-cyan-500/20 flex flex-col"
             >
-              View certificate
-              <ArrowUpRight className="w-4 h-4" />
-            </a>
-          </div>
+              <p className="text-cyan-400 font-semibold mb-2">{certification.label}</p>
+              <h3 className="text-2xl font-bold text-white mb-3">{certification.title}</h3>
+              <p className="text-gray-300 leading-relaxed mb-6 flex-1">
+                {certification.description}
+              </p>
+
+              {certification.href && (
+                <a
+                  href={certification.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg bg-gradient-to-r from-cyan-500 to-blue-600 text-white font-medium hover:opacity-90 transition"
+                >
+                  View certificate
+                  <ArrowUpRight className="w-4 h-4" />
+                </a>
+              )}
+            </div>
+          ))}
         </motion.div>
       </div>
     </section>
