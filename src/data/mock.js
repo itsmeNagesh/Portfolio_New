@@ -9,7 +9,7 @@ export const personalInfo = {
     "Designing, Configuring & Troubleshooting Reliable Enterprise Network Infrastructure",
 
   bio:
-    "Network Engineer with hands-on experience in IT infrastructure management, network administration, system troubleshooting, and enterprise technical support. Skilled in Cisco networking technologies, routing and switching, VLANs, trunking, inter-VLAN routing, static routing, OSPF, EIGRP, BGP, DHCP, DNS, and network troubleshooting. Familiar with Cisco IOS, Windows Server administration, Linux fundamentals, and network security concepts. Currently advancing networking expertise through CCNP-level studies, with a focus on enterprise networking, security, and firewall technologies. Passionate about building reliable, secure, and scalable network infrastructures.",
+    "CCNA and CCNP certified Network Engineer with 3 years of experience in network and IT support. Skilled in LAN/WAN, routing, switching, Wi-Fi, Cisco device configuration and network fault diagnosis. Experienced in configuring routers and switches, troubleshooting connectivity issues and documenting technical solutions across enterprise environments. Proficient in VLANs, OSPF, EIGRP, BGP, DHCP, DNS, NAT/PAT, ACLs, network security and Windows/Microsoft 365 support.",
 
   email: "nagesh91555@gmail.com",
   phone: "+91-9155548512",
